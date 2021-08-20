@@ -8,7 +8,7 @@
 
 
 
-## 1. JDK 环境
+## 1.JDK 环境
 
 
 
@@ -19,7 +19,7 @@
 	![image-20210818115720737](https://note.youdao.com/yws/public/resource/ae044dae27b19d4d2f191c76e6df0a10/xmlnote/WEBRESOURCE98df8ecd49565fed4be4dfe594d04521/17060)
 	
 - 下载完成后直接安装即可
-## 2. Maven 环境
+## 2.Maven 环境
 
 
 
@@ -64,7 +64,7 @@ export CLASSPATH
 source ~/.zprofile
 ```
 
-## 4. Idea 下载安装
+## 4.Idea 下载安装
 
 
 
@@ -73,12 +73,12 @@ source ~/.zprofile
 	https://www.jetbrains.com/idea/download/#section=mac
 - 下载直接安装
 
-## 5. Idea clone 代码
+## 5.Idea clone 代码
 
 
 
 - 进入 Idea
-- 工具栏——>Git——>Clone——>Url(https://github.com/apache/shardingsphere.git)
+- 工具栏-->Git-->Clone-->Url(https://github.com/apache/shardingsphere.git)
 	
 	![image-20210818110310185](https://note.youdao.com/yws/public/resource/d2c90a133be6216fadf355a5693af603/xmlnote/WEBRESOURCE714e7e0a63d84257f20230dbcc92fbbe/17045)
 - 等待结束就有刚刚克隆的最新的代码了
@@ -98,7 +98,7 @@ cd /Users/hanmeimei/IdeaProjects/shardingsphere/
 ### 编译环境
 
 ```shell
-mvn -Dmaven.javadoc.skip=true -Djacoco.skip=true -DskipITs -DskipTests clean install -T2C
+mvn -Dmaven.javadoc.skip=true -Djacoco.skip=true -DskipITs -DskipTests clean install 
 ```
 
 
@@ -106,7 +106,7 @@ mvn -Dmaven.javadoc.skip=true -Djacoco.skip=true -DskipITs -DskipTests clean ins
 ### 编译软件
 
 ```shell
-mvn -Dmaven.javadoc.skip=true -Djacoco.skip=true -DskipITs -DskipTests clean install -T4C -Prelease
+mvn -Dmaven.javadoc.skip=true -Djacoco.skip=true -DskipITs -DskipTests clean install  -Prelease
 
 cd /Users/hanmeimei/shardingsphere/shardingsphere/shardingsphere-distribution/shardingsphere-proxy-distribution/target
 
